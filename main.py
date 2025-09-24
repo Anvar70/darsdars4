@@ -1,0 +1,13 @@
+import math as m
+print(m.pow(6,2))
+print(m.pow(8,3))
+son1=int(input("Son 1: "))
+son2=int(input("Son 2: "))
+print(m.pow(son1, son2))
+print(m.pi, m.e)
+yaxlit=float(input("Yaxlit son:"))
+print(m.ceil(yaxlit))
+print(m.floor(yaxlit))
+raqam1=int(input("raqam1:"))
+print(raqam1**2)
+print(raqam1*4)
